@@ -1,3 +1,6 @@
+How to Run:
+Extract the release zip and double clik on RunGamePortal.bat
+
 How To Play:
 Welcome to the Game Portal!
 
