@@ -1,0 +1,1 @@
+Instructions: download the full folder, and open cookingtestnodemcu2 in Arduino ide, or just right click, and open with any code editor

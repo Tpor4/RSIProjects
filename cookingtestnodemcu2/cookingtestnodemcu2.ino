@@ -61,7 +61,7 @@ void setup() {
     // Thermistor resistance
       double R_therm = (3.3 - voltage) * 2000.0 / voltage;
   
-      // Refitted Steinhart-Hart coefficients
+      // Refitted Steinhart-Hart coefficients, I collected data on raw ADC vs actual temperature, and Generative AI helped me generate coefficients
       const double A = -0.000388979;
       const double B =  0.000414409;
       const double C = -0.000000617263;
